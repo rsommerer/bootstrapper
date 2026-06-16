@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+tmp/
+temp/
+.cache/
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+agent-log/*.md
+!agent-log/README.md
